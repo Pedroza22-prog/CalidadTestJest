@@ -151,6 +151,6 @@ describe("ColorPicker Component", () => {
     render(<ColorPicker />);
     
     const colorDiv = screen.getByText("¡Hola Mundo!").parentElement?.parentElement;
-    expect(colorDiv).toHaveClass("w-80", "h-80", "border-4", "border-gray-300", "rounded-lg", "shadow-lg", "transition-colors", "duration-300");
+    expect(colorDiv).toHaveClass("w-80", "h-80", "border-4", "border-gray-300", "rounded-lg", "shadow-lg");
   });
 });

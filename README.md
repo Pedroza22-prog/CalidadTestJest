@@ -1,143 +1,112 @@
-# Clase UCC - Aplicativo React con Vite
+# Proyecto de Pruebas Unitarias con Jest
 
-## Descripción
+Este proyecto contiene componentes React con sus respectivas pruebas unitarias utilizando Jest y React Testing Library.
 
-Este proyecto es un aplicativo desarrollado en **React con Vite** para aprender y aplicar **pruebas unitarias** con Jest.
+## Componentes Implementados
 
-El aplicativo incluye:
+### 1. Reloj Digital (DigitalClock)
+- Muestra la hora actual en formato HH:MM:SS
+- Se actualiza cada segundo
+- Ubicación: `src/components/DigitalClock.tsx`
+- Vista: `src/views/DigitalClockView.tsx`
+- Ruta: `/digitalclock`
 
-* **Sidebar con acordeón** para navegación.
-* **Componentes de ejemplo** para verificar dependencias.
-* **Ejercicios con pruebas unitarias**:
+### 2. Contador Regresivo (CountdownTimer)
+- Input para ingresar segundos y botón "Iniciar"
+- Decrementa en 1 cada segundo hasta llegar a 0
+- Muestra mensaje cuando termina
+- Ubicación: `src/components/CountdownTimer.tsx`
+- Vista: `src/views/CountdownTimerView.tsx`
+- Ruta: `/countdowntimer`
 
-  * Tablas de Multiplicar (`TablasMul.tsx`)
-  * Conversor de Unidades (`UnitConverter.tsx`)
-  * Validador de Contraseñas (`PasswordValidator.tsx`)
-  * Contador de Clics (`ClickCounter.tsx`)
-  * Lista de Tareas (`TodoList.tsx`)
+### 3. Selector de Colores (ColorPicker)
+- Input tipo color que cambia el fondo de un div
+- Color inicial blanco (#ffffff)
+- Persistencia en localStorage
+- Ubicación: `src/components/ColorPicker.tsx`
+- Vista: `src/views/ColorPickerView.tsx`
+- Ruta: `/colorpicker`
 
----
+### 4. Buscador en Lista (SearchList)
+- Input de texto para filtrar una lista de nombres
+- Filtrado en tiempo real
+- Mensaje "No encontrado" cuando no hay coincidencias
+- Ubicación: `src/components/SearchList.tsx`
+- Vista: `src/views/SearchListView.tsx`
+- Ruta: `/searchlist`
 
-## Instalación
+## Tecnologías Utilizadas
 
-Clonar el repositorio:
+- React 19.1.1
+- TypeScript
+- Jest 30.1.2
+- React Testing Library
+- Tailwind CSS
+- Vite
+
+## Scripts Disponibles
 
 ```bash
-git clone https://github.com/guswill24/ucc_ing_web.git
-cd clase-ucc
-```
-
-Instalar dependencias:
-
-```bash
+# Instalar dependencias
 npm install
-```
 
----
-
-## Scripts disponibles
-
-* **Iniciar servidor de desarrollo**
-
-```bash
+# Ejecutar en modo desarrollo
 npm run dev
-```
 
-* **Compilar para producción**
-
-```bash
-npm run build
-```
-
-* **Previsualizar build de producción**
-
-```bash
-npm run preview
-```
-
-* **Ejecutar pruebas unitarias**
-
-```bash
+# Ejecutar pruebas
 npm test
-```
 
-* **Revisar tipos TypeScript**
+# Construir para producción
+npm run build
 
-```bash
+# Verificar tipos TypeScript
 npm run type-check
-```
 
-* **Linting y formateo**
-
-```bash
+# Linting
 npm run lint
+
+# Formatear código
 npm run format
 ```
 
----
-
-## Estructura de Carpetas
+## Estructura del Proyecto
 
 ```
 src/
-├─ components/       # Componentes reutilizables (Sidebar, UnitConverter, etc.)
-├─ views/            # Vistas de cada ejercicio y ejemplo
-├─ AppRoutes.tsx     # Rutas principales
-└─ main.tsx          # Entrada principal de React
+├── components/          # Componentes React
+│   ├── DigitalClock.tsx
+│   ├── DigitalClock.test.tsx
+│   ├── CountdownTimer.tsx
+│   ├── CountdownTimer.test.tsx
+│   ├── ColorPicker.tsx
+│   ├── ColorPicker.test.tsx
+│   ├── SearchList.tsx
+│   └── SearchList.test.tsx
+├── views/              # Vistas de los componentes
+│   ├── DigitalClockView.tsx
+│   ├── CountdownTimerView.tsx
+│   ├── ColorPickerView.tsx
+│   └── SearchListView.tsx
+└── routes/             # Configuración de rutas
+    └── AppRoutes.tsx
 ```
 
----
+## Pruebas Unitarias
 
-## Componentes y funcionalidades
+Cada componente incluye pruebas unitarias completas que verifican:
 
-1. **Sidebar.tsx**: Menú lateral con acordeón, permite agrupar ejercicios y ejemplos.
-2. **UnitConverter.tsx**: Conversor de unidades (Celsius ↔ Fahrenheit) con input controlado.
-3. **PasswordValidator.tsx**: Validador de contraseñas dinámico, muestra requisitos cumplidos.
-4. **ClickCounter.tsx**: Contador de clics persistente usando `localStorage`.
-5. **TodoList.tsx**: Lista de tareas con agregar y eliminar elementos.
-6. **TablasMul.tsx**: Tabla de multiplicar interactiva.
+- **DigitalClock**: Formato de hora, actualización cada segundo
+- **CountdownTimer**: Funcionalidad de cuenta regresiva, validaciones
+- **ColorPicker**: Cambio de colores, persistencia en localStorage
+- **SearchList**: Filtrado de lista, mensajes de estado
 
----
+## Instalación y Uso
 
-## Pruebas unitarias
-
-Las pruebas unitarias están desarrolladas con **Jest** y **React Testing Library**.
-
-* Validan la correcta interacción de los componentes.
-* Comprobar que `localStorage` persista valores en `ClickCounter`.
-* Verificar la lógica de validación en `PasswordValidator`.
-* Confirmar el funcionamiento de agregar y eliminar tareas en `TodoList`.
-* Aseguran que los componentes principales rendericen correctamente.
-
-Ejecutar todas las pruebas:
-
-```bash
-npm test
-```
-
----
-
-## Consideraciones
-
-* Se recomienda **investigar, analizar e interpretar cada ejercicio** antes de ejecutar pruebas unitarias.
-* Las pruebas serán evaluadas de manera **individual en clase**, considerando la explicación del proceso y la solución aplicada.
-
----
-
-## Dependencias principales
-
-* `react`, `react-dom`, `react-router-dom`
-* `three`
-* `tailwindcss`
-* `framer-motion`
-* `jest`, `@testing-library/react`, `@testing-library/jest-dom`, `@types/jest`
-
----
+1. Clonar el repositorio
+2. Ejecutar `npm install`
+3. Ejecutar `npm run dev` para desarrollo
+4. Ejecutar `npm test` para las pruebas
 
 ## Autor
 
-**Gustavo Sánchez Rodríguez**
-Asignatura: Ingeniería Web
-Clase UCC
-
-# CalidadTestJest
+Proyecto desarrollado para pruebas unitarias con Jest en React.

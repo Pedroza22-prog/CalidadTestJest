@@ -146,6 +146,7 @@ describe("CountdownTimer Component", () => {
     // Verifica que volvió al estado inicial
     expect(screen.getByText("Ingresa los segundos para comenzar")).toBeInTheDocument();
     expect(startButton).not.toBeDisabled();
+    expect(input).not.toBeDisabled();
   });
 
   test("input se deshabilita durante la cuenta regresiva", () => {
