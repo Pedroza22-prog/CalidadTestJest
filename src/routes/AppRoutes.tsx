@@ -13,6 +13,10 @@ import ConversorUnid from "../views/ConversorUnid";
 import ValidContrasena from "../views/ValidContrasena";
 import ContadorClics from "../views/ContadorClics";
 import ListaTareas from "../views/ListaTareas";
+import DigitalClockView from "../views/DigitalClockView";
+import CountdownTimerView from "../views/CountdownTimerView";
+import ColorPickerView from "../views/ColorPickerView";
+import SearchListView from "../views/SearchListView";
 
 export default function AppRoutes() {
   return (
@@ -29,6 +33,10 @@ export default function AppRoutes() {
         <Route path="validcontrasena" element={<ValidContrasena />} />
         <Route path="contadorclics" element={<ContadorClics />} />
         <Route path="listareas" element={<ListaTareas />} />
+        <Route path="digitalclock" element={<DigitalClockView />} />
+        <Route path="countdowntimer" element={<CountdownTimerView />} />
+        <Route path="colorpicker" element={<ColorPickerView />} />
+        <Route path="searchlist" element={<SearchListView />} />
       </Route>
     </Routes>
   );
